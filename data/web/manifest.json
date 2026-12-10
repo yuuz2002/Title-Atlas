@@ -1,0 +1,101 @@
+{
+  "baseline": "corpus_analysis_baseline_2026-12-03_v1.csv",
+  "baselineSha256": "CE51FE129D3A4996CF92CF0498CC78EDDC3DA113D4F63925873B2368C8FCB069",
+  "rows": 513,
+  "generatedOn": "2026-12-09",
+  "method": "Website data generated from the frozen baseline without editing source values.",
+  "lengthMethod": "Whitespace-delimited title tokens containing a letter or digit; hyphenated names count as one token.",
+  "lengthCounts": {
+    "1": 198,
+    "4+": 74,
+    "2": 161,
+    "3": 80
+  },
+  "categoryOrder": [
+    "literal",
+    "transcreation",
+    "phonetic_proper_name",
+    "composite_mixed",
+    "retained_original"
+  ],
+  "categoryLabels": {
+    "literal": {
+      "en": "Literal",
+      "zh": "直譯",
+      "definition_en": "The Chinese title closely follows the source meaning, including clarifying information already implied by the source.",
+      "definition_zh": "中文標題與英文標題的核心語義基本對應，也包括補充原詞已隱含的常識或類別資訊。"
+    },
+    "transcreation": {
+      "en": "Transcreation",
+      "zh": "創意改寫",
+      "definition_en": "The Chinese title is creatively reframed around character, plot, theme, audience, or market appeal.",
+      "definition_zh": "中文標題根據角色、情節、主旨、受眾或市場吸引力進行創造性改寫。"
+    },
+    "phonetic_proper_name": {
+      "en": "Phonetic / proper-name",
+      "zh": "音譯／專名",
+      "definition_en": "The Chinese title mainly reproduces sound or an established person, place, or brand name.",
+      "definition_zh": "中文標題主要再現英文讀音，或使用既定的人名、地名或品牌名。"
+    },
+    "composite_mixed": {
+      "en": "Composite mixed",
+      "zh": "混合譯法",
+      "definition_en": "Two or more substantive operations jointly form the Chinese title.",
+      "definition_zh": "中文標題由兩種或以上實質性處理共同構成。"
+    },
+    "retained_original": {
+      "en": "Retained original",
+      "zh": "保留原標題",
+      "definition_en": "After medium qualifiers are removed, the title remains in English without a substantive Chinese translation.",
+      "definition_zh": "去除媒介限定語後，作品名稱仍以英文保留，沒有實質性中譯。"
+    }
+  },
+  "mediumLabels": {
+    "book": {
+      "en": "Book",
+      "zh": "書籍"
+    },
+    "film": {
+      "en": "Film",
+      "zh": "電影"
+    },
+    "television": {
+      "en": "Television",
+      "zh": "電視"
+    }
+  },
+  "lengthLabels": {
+    "1": {
+      "en": "1 word",
+      "zh": "1 個詞"
+    },
+    "2": {
+      "en": "2 words",
+      "zh": "2 個詞"
+    },
+    "3": {
+      "en": "3 words",
+      "zh": "3 個詞"
+    },
+    "4+": {
+      "en": "4+ words",
+      "zh": "4 個詞以上"
+    },
+    "single_word": {
+      "en": "One word",
+      "zh": "單詞標題"
+    },
+    "multi_word": {
+      "en": "Multi-word",
+      "zh": "多詞標題"
+    },
+    "three_or_fewer": {
+      "en": "<= 3 words",
+      "zh": "不超過 3 個詞"
+    },
+    "over_three": {
+      "en": "> 3 words",
+      "zh": "超過 3 個詞"
+    }
+  }
+}
