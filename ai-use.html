@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="AI use declaration for the English-Chinese work-title translation corpus."
+    >
+    <title>AI Use Declaration | Title Atlas</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">T→</span>
+          <span class="brand-copy">
+            <strong data-i18n="site.name">Title Atlas</strong>
+            <span data-i18n="site.subtitle">English-Chinese corpus</span>
+          </span>
+        </a>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="index.html#explore" data-i18n="nav.explore">Explorer</a>
+          <a href="report.html" data-i18n="nav.report">Learning report</a>
+          <a href="codebook.html" data-i18n="nav.codebook">Codebook</a>
+          <a href="ai-use.html" data-i18n="nav.ai">AI use</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="language-switch"
+            type="button"
+            data-language-switch
+            aria-label="Switch interface to Traditional Chinese"
+            aria-pressed="false"
+          >繁中</button>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-nav-toggle
+            aria-controls="site-navigation"
+            aria-expanded="false"
+            data-i18n-aria-label="nav.menu"
+          ><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" id="main">
+      <header class="page-intro">
+        <p class="eyebrow" data-i18n="page.ai.eyebrow"></p>
+        <h1>
+          <span class="lang-en">AI use declaration.</span>
+          <span class="lang-zh">人工智能使用聲明。</span>
+        </h1>
+        <p>
+          <span class="lang-en">A short, honest account of what AI did, what the researcher checked, and where the boundary sat.</span>
+          <span class="lang-zh">簡要而誠實地說明人工智能完成了什麼、研究者核對了什麼，以及界線在哪裏。</span>
+        </p>
+      </header>
+
+      <div class="prose-layout">
+        <nav class="toc" aria-label="Declaration contents">
+          <strong>Contents / 目錄</strong>
+          <a href="#tools">01 Tools / 工具</a>
+          <a href="#tasks">02 Tasks / 任務</a>
+          <a href="#manual">03 Manual work / 人工工作</a>
+          <a href="#prompts">04 Prompts / 提示</a>
+          <a href="#errors">05 Errors / 錯誤</a>
+          <a href="#boundary">06 Boundary / 界線</a>
+        </nav>
+
+        <article class="article">
+          <section id="tools">
+            <p class="section-tag">01 · Tools / 工具</p>
+            <h2><span class="lang-en">Which AI tools were used?</span><span class="lang-zh">使用了哪些人工智能工具？</span></h2>
+            <p class="lang-en">I used a Codex agent, with DeepSeek V4.1 Flash and DeepSeek-v4-pro configured through cc switch, to assist me in building the corpus.</p>
+            <p class="lang-zh">我使用 Codex agent，並透過 cc switch 配置 DeepSeek V4.1 Flash 與 DeepSeek-v4-pro，協助我建立語料庫。</p>
+          </section>
+
+          <section id="tasks">
+            <p class="section-tag">02 · Tasks / 任務</p>
+            <h2><span class="lang-en">What was AI asked to do?</span><span class="lang-zh">要求人工智能完成什麼？</span></h2>
+            <ul class="lang-en">
+              <li>Read and summarise the brief, then check feasibility across possible corpus topics.</li>
+              <li>Inspect OPUS title pairs, propose cleaning rules, detect duplicates and flag possible source–target mismatches.</li>
+              <li>Propose and apply translation categories, subject to my revision and review.</li>
+              <li>Run descriptive statistics and title-length tests, and create draft charts.</li>
+              <li>Generate the static website code, bilingual interface text, Codebook layout and Learning Report draft.</li>
+            </ul>
+            <ul class="lang-zh">
+              <li>閱讀及總結作業文件，再檢查不同候選語料主題的可行性。</li>
+              <li>檢視 OPUS 標題對，提出清洗規則、偵測重複，並標示可能的英中錯配。</li>
+              <li>提出及套用翻譯分類，但接受我的修訂與審核。</li>
+              <li>執行描述統計與標題長度檢定，並製作圖表草稿。</li>
+              <li>產生靜態網站程式、雙語介面文字、分類手冊版式及學習報告草稿。</li>
+            </ul>
+          </section>
+
+          <section id="manual">
+            <p class="section-tag">03 · Manual work / 人工工作</p>
+            <h2><span class="lang-en">What did I do and check by hand?</span><span class="lang-zh">我本人完成了什麼、核對了什麼？</span></h2>
+            <ul class="lang-en">
+              <li>I chose the final topic and corrected the required direction to <code>source_text = English work title</code> and <code>target_text = Chinese work title</code>.</li>
+              <li>I reviewed manual samples and ambiguous records, rejected mismatched and duplicate entries, corrected punctuation and titles, and changed category decisions when the evidence required it.</li>
+              <li>I approved the frozen analysis baseline of 513 records, including 66 records marked <code>human_checked=yes</code>.</li>
+              <li>After the pilot and category tests, I reviewed the evidence and revised the five-category codebook.</li>
+              <li>I referred to AI-generated drafts and rewrote the Learning Report and Codebook in my own words.</li>
+              <li>I treated AI-generated code and claims as drafts until I checked them against the data.</li>
+            </ul>
+            <ul class="lang-zh">
+              <li>我選定最終題目，並把資料方向更正為 <code>source_text = 英文作品名</code>、<code>target_text = 中文作品名</code>。</li>
+              <li>我審核人工樣本與邊界記錄，拒絕錯配及重複項，修正標點與作品名，並在證據需要時更改分類判斷。</li>
+              <li>我確認凍結分析基線共有 513 條，其中 66 條標為 <code>human_checked=yes</code>。</li>
+              <li>先導測試與分類測試後，我根據證據重新檢視並修訂五類分類手冊。</li>
+              <li>我參考 AI 提供的草稿，重新撰寫 Learning Report 和 Codebook。</li>
+              <li>AI 產生的程式與說法均視為草稿，直到與資料核對為止。</li>
+            </ul>
+          </section>
+
+          <section id="prompts">
+            <p class="section-tag">04 · Prompts / 提示</p>
+            <h2><span class="lang-en">Prompt screenshots</span><span class="lang-zh">提示詞截圖</span></h2>
+            <div class="prompt-gallery">
+              <figure>
+                <img src="assets/ai-prompt-1.png" alt="Prompt screenshot 1: investigating Simplified and Traditional Chinese titles">
+                <figcaption>Prompt 1 / 提示一</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/ai-prompt-2.png" alt="Prompt screenshot 2: revising the category scheme after the pilot annotation">
+                <figcaption>Prompt 2 / 提示二</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/ai-prompt-3.png" alt="Prompt screenshot 3: analysing English title length and translation strategy">
+                <figcaption>Prompt 3 / 提示三</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section id="errors">
+            <p class="section-tag">05 · Errors / 錯誤</p>
+            <h2><span class="lang-en">One thing AI got wrong</span><span class="lang-zh">人工智能曾出錯的地方</span></h2>
+            <p class="lang-en">An early route treated multiple Chinese renderings as if they could be organised directly into Mainland China, Hong Kong and Taiwan versions. Inspection of the frozen fields showed no reliable regional source. The website was changed to compare variants without assigning regions and to mark every regional link as unverified.</p>
+            <p class="lang-zh">早期方案曾把多個中文譯名視為可直接整理成中國大陸、香港與台灣版本。檢查凍結欄位後，發現沒有可靠的地區來源。網站因此改為只比較譯名變體，不指派地區，並把所有地區連結標為未核實。</p>
+            <p class="lang-en">A second lesson came from category testing: an apparently separate “literal plus information addition” could collapse into the revised literal category, while genuine image combination remained mixed. This was corrected through explicit examples and a decision priority.</p>
+            <p class="lang-zh">第二個教訓來自分類測試：看似獨立的「直譯＋資訊增譯」其實可納入修訂後的直譯類，而真正結合不同意象的情況才屬混合譯法。這項問題透過明確正反例與判定次序修正。</p>
+          </section>
+
+          <section id="boundary">
+            <p class="section-tag">06 · Boundary / 界線</p>
+            <h2><span class="lang-en">What AI could and could not do</span><span class="lang-zh">人工智能能做與不能做的事</span></h2>
+            <p class="lang-en">AI could accelerate candidate checking, code generation, consistency checks and drafting. It could not make the project's scholarly judgements for me, verify every title independently, or turn an absent source into evidence. The final topic, classification revisions, manual checks and responsibility for the public website remain mine.</p>
+            <p class="lang-zh">人工智能可加快候選檢查、程式生成、一致性核對與草擬工作；但它不能替我作出本計劃的學術判斷、獨立核實每一條標題，也不能把缺失來源變成證據。最終題目、分類修訂、人工核對及公開網站的責任仍由我承擔。</p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong data-i18n="footer.aboutTitle"></strong>
+          <p data-i18n="footer.aboutBody"></p>
+          <p class="footer-source">
+            <span class="lang-en">Corpus source: <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a> via OPUS, CC-BY-SA.</span>
+            <span class="lang-zh">語料來源：OPUS 的 <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a>，CC-BY-SA。</span>
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html#explore" data-i18n="footer.explore"></a>
+          <a href="report.html#method" data-i18n="footer.method"></a>
+          <a href="report.html" data-i18n="footer.report"></a>
+          <a href="codebook.html" data-i18n="footer.codebook"></a>
+          <a href="ai-use.html" data-i18n="footer.ai"></a>
+        </nav>
+      </div>
+    </footer>
+    <script src="assets/i18n.js" defer></script>
+    <script src="assets/site.js" defer></script>
+  </body>
+</html>

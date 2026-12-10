@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Bilingual learning report for the English-Chinese work-title translation corpus."
+    >
+    <title>Learning Report | Title Atlas</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">T→</span>
+          <span class="brand-copy">
+            <strong data-i18n="site.name">Title Atlas</strong>
+            <span data-i18n="site.subtitle">English-Chinese corpus</span>
+          </span>
+        </a>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="index.html#explore" data-i18n="nav.explore">Explorer</a>
+          <a href="report.html" data-i18n="nav.report">Learning report</a>
+          <a href="codebook.html" data-i18n="nav.codebook">Codebook</a>
+          <a href="ai-use.html" data-i18n="nav.ai">AI use</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="language-switch"
+            type="button"
+            data-language-switch
+            aria-label="Switch interface to Traditional Chinese"
+            aria-pressed="false"
+          >繁中</button>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-nav-toggle
+            aria-controls="site-navigation"
+            aria-expanded="false"
+            data-i18n-aria-label="nav.menu"
+          ><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" id="main">
+      <header class="page-intro">
+        <p class="eyebrow" data-i18n="page.report.eyebrow"></p>
+        <h1>
+          <span class="lang-en">Title Atlas learning report</span>
+          <span class="lang-zh">Title Atlas 學習報告</span>
+        </h1>
+        <p>
+          <span class="lang-en">A learning report for the English–Chinese book and screen title corpus.</span>
+          <span class="lang-zh">英中書籍與影視標題語料庫的學習報告。</span>
+        </p>
+      </header>
+
+      <div class="prose-layout">
+        <nav class="toc" aria-label="Report contents">
+          <strong>Contents / 目錄</strong>
+          <a href="#origin">01 Origin / 緣起</a>
+          <a href="#background">02 Background / 背景</a>
+          <a href="#gap">03 Gap / 研究缺口</a>
+          <a href="#questions">04 Questions / 問題</a>
+          <a href="#method">05 Method / 方法</a>
+          <a href="#analysis">06 Analysis / 分析</a>
+          <a href="#conclusion">07 Conclusion / 結論</a>
+          <a href="#reflection">08 Reflection / 反思</a>
+          <a href="#references">09 References / 參考文獻</a>
+        </nav>
+
+        <article class="article">
+          <section id="origin">
+            <p class="section-tag">01 · Origin / 緣起</p>
+            <h2><span class="lang-en">Origin</span><span class="lang-zh">緣起</span></h2>
+            <p class="lang-en">Several weeks ago I was wandering around the neighborhood, and I noticed a screen showing the latest film which was called <em>Ghost Soldiers</em>, but the Chinese translation is “幽灵杀神”. It sparked my interest. “幽灵” is just a literal translation of “ghost” while “杀神” is actually a “trans-creation”, emphasizing the character’s power. This interesting finding drove me to further investigate this topic: “English-Chinese translations of books and screen titles”.</p>
+            <p class="lang-zh">幾週前我在住處附近散步，看到一個螢幕播放著新片 <em>Ghost Soldiers</em>，其中文譯名是「幽靈殺神」。這引起了我的興趣。「幽靈」只是 “ghost” 的直譯，而「殺神」其實是創意改寫，強調角色的力量。這個有趣的發現促使我進一步研究「書籍與影視作品名的英中翻譯」這個題目。</p>
+          </section>
+
+          <section id="background">
+            <p class="section-tag">02 · Background / 背景</p>
+            <h2><span class="lang-en">Background</span><span class="lang-zh">背景</span></h2>
+            <p class="lang-en">Titles deserve separate attention because they play significant importance in attracting target audiences and affecting how people encounter the works. From investigating the English-Chinese translation strategy of media titles, we can explore audiences’ tastes and spreading strategies of different cultures and markets.</p>
+            <p class="lang-zh">作品名值得特別關注，因為它們對吸引目標受眾、影響人們接觸作品的方式十分重要。透過研究媒介標題的英中翻譯策略，我們可以探索不同文化與市場的受眾品味和傳播策略。</p>
+            <p class="lang-en">Building a small corpus of 500+ items can be a difficult task, and I chose “books and screen titles” to broaden my topic, at the same time compare translation strategies of different media titles.</p>
+            <p class="lang-zh">建立五百多項的小型語料庫可能很困難，因此我選擇「書籍與影視標題」以擴大題目範圍，同時比較不同媒介標題的翻譯策略。</p>
+            <p class="lang-en">Then I chose the English–Chinese subset of <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014, distributed by OPUS</a>, as my source of candidate titles. It contains large quantities of short Wikipedia titles, and its origin is traceable and easy to check.</p>
+            <p class="lang-zh">之後我選擇由 OPUS 發佈的 <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a> 英中雙語子集作為候選標題來源。這個語料庫包含大量短篇維基百科標題，來源可追溯，也容易核對。</p>
+          </section>
+
+          <section id="gap">
+            <p class="section-tag">03 · Gap / 研究缺口</p>
+            <h2><span class="lang-en">Gap</span><span class="lang-zh">研究缺口</span></h2>
+            <p class="lang-en">There are two main problems that still exist in my project.</p>
+            <p class="lang-zh">我的專案中仍存在兩個主要問題。</p>
+            <p class="lang-en">The first one is regional variants ambiguity. I used to decide on concentrating on English and simplified Chinese title pairs, so I asked AI to exclude traditional Chinese titles. Although AI can easily exclude most of them, some titles that look the same in both traditional and simplified Chinese still exist in my database. For example, the film <em>V for Vendetta</em>: its Chinese mainland translation is “V字仇杀队”, while its Hong Kong translation is “V怪客”. AI cannot decide which to exclude.</p>
+            <p class="lang-zh">第一個問題是地區變體歧義。我原本決定只研究英文與簡體中文標題對，因此要求 AI 排除繁體中文標題。雖然 AI 可以排除大部分，但有些簡繁同形的標題仍留在資料庫。例如電影 <em>V for Vendetta</em>，其中國大陸譯名是「V字仇杀队」，而香港譯名是「V怪客」；AI 無法判斷應排除哪一個。</p>
+            <p class="lang-en">The second problem is indirect translation paths. Some books and films were originally produced in other languages, so the English and Chinese titles may be translated separately.</p>
+            <p class="lang-zh">第二個問題是間接翻譯路徑。有些書籍與電影最初以其他語言創作，因此英文和中文標題可能是分別翻譯的。</p>
+            <p class="lang-en">In order to solve these problems, I ordered AI to filter out entries that were actually romanized letters from other languages. Although it searched through Wikipedia pages, the outcomes are not really good. So I cooperated with Deepseek, checked these uncertain items manually, and sent my feedback. But I cannot guarantee that all entries follow the English to Chinese translation path strictly and some entries are actually Chinese titles translated into English.</p>
+            <p class="lang-zh">為了解決這些問題，我要求 AI 過濾掉實際上是其他語言羅馬化字母的條目。雖然它搜尋了維基百科頁面，但結果並不好。因此我與 Deepseek 合作，人工核對這些不確定條目並回饋。但我無法保證所有條目都嚴格遵循英中翻譯路徑；有些條目其實是由中文標題譯成英文。</p>
+          </section>
+
+          <section id="questions">
+            <p class="section-tag">04 · Questions / 問題</p>
+            <h2><span class="lang-en">Questions</span><span class="lang-zh">研究問題</span></h2>
+            <p class="lang-en">By building and investigating this title corpus, I tried to figure out answers to these questions:</p>
+            <p class="lang-zh">透過建立和研究這個標題語料庫，我試圖回答以下問題：</p>
+            <ol class="lang-en">
+              <li>Which translation strategy domains within books, films and television?</li>
+              <li>How does translation strategy preference change as the English title grows longer?</li>
+            </ol>
+            <ol class="lang-zh">
+              <li>書籍、電影與電視作品名分別傾向哪一種翻譯策略？</li>
+              <li>英文標題變長時，翻譯策略偏好如何改變？</li>
+            </ol>
+          </section>
+
+          <section id="method">
+            <p class="section-tag">05 · Method / 方法</p>
+            <h2><span class="lang-en">Method</span><span class="lang-zh">方法</span></h2>
+            <p class="lang-en">I carried out my project following these steps:</p>
+            <p class="lang-zh">我按照以下步驟完成專案：</p>
+            <div class="method-step">
+              <span class="step-number">1</span>
+              <div>
+                <h3><span class="lang-en">Brainstorming</span><span class="lang-zh">構思主題</span></h3>
+                <p class="lang-en">I came up with several topics, and ordered AI to investigate corpus resources and evaluate the feasibility.</p>
+                <p class="lang-zh">我提出幾個主題，並要求 AI 調查語料資源、評估可行性。</p>
+              </div>
+            </div>
+            <div class="method-step">
+              <span class="step-number">2</span>
+              <div>
+                <h3><span class="lang-en">Pilot sampling and defining cleaning standards</span><span class="lang-zh">試點抽樣與制定清洗標準</span></h3>
+                <p class="lang-en">Using seed 2026, I drew a pilot sample of 30 records. AI surfaced two major problems in the raw data: misaligned English-Chinese pairs due to linking to wrong pages on Wikipedia, and entries that were in other languages. Reviewing the samples myself, I found a further issue — Simplified and Traditional Chinese titles both existed in this resource. Combining these findings, we defined the data cleaning method.</p>
+                <p class="lang-zh">使用種子 2026，我抽取了 30 筆試點樣本。AI 發現原始資料有兩個主要問題：因維基百科連結到錯誤頁面而造成的英中錯配，以及其他語言的條目。我自己審核樣本後又發現一個問題——簡體與繁體中文標題同時存在於資源中。綜合這些發現，我們制定了資料清洗方法。</p>
+              </div>
+            </div>
+            <div class="method-step">
+              <span class="step-number">3</span>
+              <div>
+                <h3><span class="lang-en">Building the corpus and human checking</span><span class="lang-zh">建立語料庫與人工核對</span></h3>
+                <p class="lang-en">Then AI used seed 2026 to draw a database of 650 items. After cleaning the glossary, the quantity shrank to 473 and AI sent 60 uncertain entries back to me. I checked their Wikipedia pages manually. After several turns of sampling and human-checking, we froze the database, which eventually contained 513 title pairs.</p>
+                <p class="lang-zh">之後 AI 使用種子 2026 抽出 650 筆資料。清洗後數量減少到 473 筆，AI 將 60 筆不確定條目交還給我。我人工核對它們的維基百科頁面。經過多輪抽樣與人工核對，我們凍結了最終包含 513 組標題對的資料庫。</p>
+              </div>
+            </div>
+            <div class="method-step">
+              <span class="step-number">4</span>
+              <div>
+                <h3><span class="lang-en">Setting up categories and annotation</span><span class="lang-zh">制定分類與標註</span></h3>
+                <p class="lang-en">I defined the category strategy and ran a pilot annotation on 30 records (seed20261201). Based on the AI’s trial labels, I issued specific corrective suggestions and had the AI draw an annotation flowchart, thus refining the code book. Using the finalized code book, AI annotated the full corpus.</p>
+                <p class="lang-zh">我定義分類策略，並在 30 筆記錄上進行試點標註（seed20261201）。根據 AI 的試標結果，我提出具體修正意見，讓 AI 繪製標註流程圖，從而完善分類手冊。之後 AI 使用定稿分類手冊標註整個語料庫。</p>
+              </div>
+            </div>
+            <div class="method-step">
+              <span class="step-number">5</span>
+              <div>
+                <h3><span class="lang-en">Visualization</span><span class="lang-zh">視覺化</span></h3>
+                <p class="lang-en">AI calculated summary statistics to explore our two questions. Then I chose relational, hierarchical and distributional graphs to visualize our statistics. Deepseek and the Codex agent built the website.</p>
+                <p class="lang-zh">AI 計算摘要統計以探索我們的兩個問題。之後我選擇關係型、層級型與分佈型圖表來視覺化統計結果。Deepseek 與 Codex agent 建置了網站。</p>
+              </div>
+            </div>
+            <p><a href="codebook.html">Read the full Codebook / 閱讀完整分類手冊 →</a></p>
+          </section>
+
+          <section id="analysis">
+            <p class="section-tag">06 · Analysis / 分析</p>
+            <h2><span class="lang-en">Analysis</span><span class="lang-zh">分析</span></h2>
+            <figure class="figure">
+              <img src="assets/report-strategy.png" alt="Strategy frequency and within-medium strategy shares">
+              <figcaption>
+                <span class="lang-en">Figure 1. Overall strategy frequency and within-medium shares, frozen baseline n = 513.</span>
+                <span class="lang-zh">圖一：整體策略頻率與各媒介內部比例，凍結基線 n = 513。</span>
+              </figcaption>
+            </figure>
+            <h3><span class="lang-en">Media → translation strategy</span><span class="lang-zh">媒介 → 翻譯策略</span></h3>
+            <p class="lang-en">Literal translation is the overall default at 286 of 513 titles (55.8%). Yet the media profiles differ. Books use literal translation most sharply (63.0%), films show the strongest transcreation share (24.8%) and the highest composite mixed share (10.8%), while television sits between them but leans literal (67.8%). The <a href="index.html#explore">Media → translation strategy</a> Sankey makes these flows visible.</p>
+            <p class="lang-zh">直譯是整體預設，共 286/513 條（55.8%）。但各媒介輪廓不同：書籍的直譯比例最高（63.0%）；電影的創意改寫（24.8%）與混合譯法（10.8%）比例最高；電視介於兩者之間，但更偏向直譯（67.8%）。<a href="index.html#explore">「媒介 → 翻譯策略」桑基圖</a>呈現這些流向。</p>
+
+            <figure class="figure">
+              <img src="assets/report-length.png" alt="Heatmap of English title length and Chinese translation strategy">
+              <figcaption>
+                <span class="lang-en">Figure 2. Strategy shares within four English title-length groups.</span>
+                <span class="lang-zh">圖二：四個英文標題長度組內的策略比例。</span>
+              </figcaption>
+            </figure>
+            <h3><span class="lang-en">Title length × strategy</span><span class="lang-zh">標題長度 × 策略</span></h3>
+            <p class="lang-en">One-word titles are the main exception: 24.7% use phonetic or proper-name rendering, compared with only 4.4% of multi-word titles. Multi-word titles instead lean literal (63.2%) and mixed (10.5%). The one-word versus multi-word association is moderate (Cramér's V = .36; Monte Carlo p &lt; .001). The three-or-fewer versus over-three split is much weaker (V = .16; p = .014). The interactive <a href="index.html#explore">English title length × strategy heatmap</a> retains both raw counts and row percentages.</p>
+            <p class="lang-zh">單詞標題是主要例外：24.7% 採音譯或專名處理，多詞標題僅 4.4%。多詞標題更偏直譯（63.2%）與混合譯法（10.5%）。單詞與多詞的關聯屬中等（Cramér's V = .36；Monte Carlo p &lt; .001）；「三個詞以下」與「超過三個詞」的差異則明顯較弱（V = .16；p = .014）。互動的<a href="index.html#explore">「英文標題長度 × 翻譯策略」熱力圖</a>同時提供原始數量與同組百分比。</p>
+          </section>
+
+          <section id="conclusion">
+            <p class="section-tag">07 · Conclusion / 結論</p>
+            <h2><span class="lang-en">Conclusion</span><span class="lang-zh">結論</span></h2>
+            <p class="lang-en">The corpus shows a strong descriptive baseline: literal translation dominates, but media and English title length materially change the distribution.</p>
+            <p class="lang-zh">語料庫呈現清楚的描述性基線：直譯佔多數，但媒介與英文標題長度會實質改變策略分佈。</p>
+            <p class="lang-en">Film titles show a preference for transcreation and composite mixed translation strategy, which appears to be linked to their highly commercialized nature.</p>
+            <p class="lang-zh">電影標題較傾向創意改寫與混合譯法，這似乎與其高度商業化的特質有關。</p>
+            <p class="lang-en">Short titles create more room for proper-name and phonetic treatment; longer titles create more opportunities for literal or composite solutions.</p>
+            <p class="lang-zh">短標題較常採專名或音譯處理；長標題則提供更多直譯或混合譯法的空間。</p>
+          </section>
+
+          <section id="reflection">
+            <p class="section-tag">08 · Reflection / 反思</p>
+            <h2><span class="lang-en">Reflection</span><span class="lang-zh">反思</span></h2>
+            <p class="lang-en">It is the first time I used an AI agent to build up a corpus. At first I thought AI could do everything for me, but it turned out that AI had many shortcomings: it could not identify the validity of every entry, and it got stuck on some minor problems while ignoring more important ones. So I think it is useful to ask the AI agent to explain every step, and human researchers can identify questions and learn at the same time.</p>
+            <p class="lang-zh">這是我第一次使用 AI agent 建立語料庫。起初我以為 AI 能為我完成一切，但結果發現 AI 有許多不足：無法判斷每一筆條目是否有效，有時會卡在一些小問題上，卻忽略更重要的問題。因此，我認為讓 AI agent 解釋每一步很有用，人類研究者可以在同一過程中發現問題並學習。</p>
+            <p class="lang-en">The main gain from this task was learning to establish a data cleaning method: not just issuing generic prompts (such as duplication) to AI, but rather observing data characteristics to build specific, adaptable cleaning criteria that address the database’s underlying issues.</p>
+            <p class="lang-zh">這項任務最大的收穫，是學習建立資料清洗方法：不是只向 AI 發出籠統的提示（例如去重），而是觀察資料特徵，建立具體、可調整的清洗標準，以處理資料庫的根本問題。</p>
+            <p class="lang-en">Further improvements can be made, including comparing different Chinese translations from mainland China, Hong Kong and Taiwan. We can also set up secondary categories under “composite mixed translation” to investigate further.</p>
+            <p class="lang-zh">未來還可進一步改進，包括比較中國大陸、香港與台灣的不同中文譯名；也可以在「混合譯法」下建立次級分類，作更深入的研究。</p>
+            <p><a href="ai-use.html">Read the AI Use Declaration / 閱讀人工智能使用聲明 →</a></p>
+          </section>
+
+          <section id="references">
+            <p class="section-tag">09 · References / 參考文獻</p>
+            <h2><span class="lang-en">References</span><span class="lang-zh">參考文獻</span></h2>
+            <ol class="reference-list lang-en">
+              <li>LinguaTools (Peter Kolb &amp; Prochazkova GbR). 2014. <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh"><em>LinguaTools-WikiTitles</em>, Version v2014, English–Chinese</a> [Data set]. OPUS. Licence: CC-BY-SA. Accessed 11 December 2026.</li>
+              <li>Tiedemann, Jörg. 2012. “<a href="https://www.lrec-conf.org/proceedings/lrec2012/pdf/463_Paper.pdf">Parallel Data, Tools and Interfaces in OPUS</a>.” In <em>Proceedings of the Eighth International Conference on Language Resources and Evaluation (LREC’12)</em>. Istanbul: European Language Resources Association.</li>
+            </ol>
+            <ol class="reference-list lang-zh">
+              <li>LinguaTools（Peter Kolb &amp; Prochazkova GbR，2014）。<a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh"><em>LinguaTools-WikiTitles</em>（v2014），英中雙語資料集</a>。OPUS。授權：CC-BY-SA。擷取日期：2026 年 12 月 11 日。</li>
+              <li>Tiedemann, Jörg（2012）。〈<a href="https://www.lrec-conf.org/proceedings/lrec2012/pdf/463_Paper.pdf">Parallel Data, Tools and Interfaces in OPUS</a>〉。載於《Proceedings of the Eighth International Conference on Language Resources and Evaluation (LREC’12)》。Istanbul：European Language Resources Association。</li>
+            </ol>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong data-i18n="footer.aboutTitle"></strong>
+          <p data-i18n="footer.aboutBody"></p>
+          <p class="footer-source">
+            <span class="lang-en">Corpus source: <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a> via OPUS, CC-BY-SA.</span>
+            <span class="lang-zh">語料來源：OPUS 的 <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a>，CC-BY-SA。</span>
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html#explore" data-i18n="footer.explore"></a>
+          <a href="report.html#method" data-i18n="footer.method"></a>
+          <a href="report.html" data-i18n="footer.report"></a>
+          <a href="codebook.html" data-i18n="footer.codebook"></a>
+          <a href="ai-use.html" data-i18n="footer.ai"></a>
+        </nav>
+      </div>
+    </footer>
+    <script src="assets/i18n.js" defer></script>
+    <script src="assets/site.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Interactive study of English-to-Chinese translation strategies in book, film and television titles."
+    >
+    <title>Title Atlas | English-Chinese Work Titles</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">T→</span>
+          <span class="brand-copy">
+            <strong data-i18n="site.name">Title Atlas</strong>
+            <span data-i18n="site.subtitle">English-Chinese corpus</span>
+          </span>
+        </a>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="#explore" data-i18n="nav.explore">Explorer</a>
+          <a href="report.html" data-i18n="nav.report">Learning report</a>
+          <a href="codebook.html" data-i18n="nav.codebook">Codebook</a>
+          <a href="ai-use.html" data-i18n="nav.ai">AI use</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="language-switch"
+            type="button"
+            data-language-switch
+            aria-label="Switch interface to Traditional Chinese"
+            aria-pressed="false"
+          >繁中</button>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-nav-toggle
+            aria-controls="site-navigation"
+            aria-expanded="false"
+            data-i18n-aria-label="nav.menu"
+          ><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+          <h1 id="hero-title">
+            <span data-i18n="hero.titleStart">Translating Book and Screen Titles:</span>
+            <em data-i18n="hero.titleAccent">An Interactive Corpus of English-Chinese Title Pairs</em>
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead"></p>
+        </div>
+        <aside class="hero-aside">
+          <p class="eyebrow" data-i18n="hero.asideLabel"></p>
+          <div class="dataset-fact">
+            <span>513</span>
+            <strong data-i18n="hero.statPairs">title pairs</strong>
+          </div>
+          <div class="dataset-fact">
+            <span>5</span>
+            <strong data-i18n="hero.statStrategies">strategies</strong>
+          </div>
+          <div class="dataset-fact">
+            <span>3</span>
+            <strong data-i18n="hero.statMedia">media types</strong>
+          </div>
+          <div class="dataset-fact">
+            <span>66</span>
+            <strong data-i18n="hero.statChecked">human checked</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" id="explore" aria-labelledby="explore-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag" data-i18n="explore.eyebrow"></p>
+            <h2 id="explore-title" data-i18n="explore.title"></h2>
+          </div>
+          <p data-i18n="explore.intro"></p>
+        </div>
+
+        <div class="control-bar" aria-label="Corpus filters">
+          <div class="control-grid">
+            <div class="field search-field">
+              <label for="searchInput" data-i18n="filter.search"></label>
+              <input
+                class="input"
+                id="searchInput"
+                type="search"
+                autocomplete="off"
+                data-i18n-placeholder="filter.searchPlaceholder"
+              >
+            </div>
+            <div class="field">
+              <label for="categoryFilter" data-i18n="filter.category"></label>
+              <select class="select" id="categoryFilter">
+                <option value="" data-i18n="filter.allCategories"></option>
+                <option value="literal" data-localize-category="literal"></option>
+                <option value="transcreation" data-localize-category="transcreation"></option>
+                <option value="phonetic_proper_name" data-localize-category="phonetic_proper_name"></option>
+                <option value="composite_mixed" data-localize-category="composite_mixed"></option>
+                <option value="retained_original" data-localize-category="retained_original"></option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mediumFilter" data-i18n="filter.medium"></label>
+              <select class="select" id="mediumFilter">
+                <option value="" data-i18n="filter.allMedia"></option>
+                <option value="book" data-localize-medium="book"></option>
+                <option value="film" data-localize-medium="film"></option>
+                <option value="television" data-localize-medium="television"></option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="checkedFilter" data-i18n="filter.checked"></label>
+              <select class="select" id="checkedFilter">
+                <option value="" data-i18n="filter.allChecks"></option>
+                <option value="yes" data-i18n="filter.checkedYes"></option>
+                <option value="no" data-i18n="filter.checkedNo"></option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="lengthFilter" data-i18n="filter.length"></label>
+              <select class="select" id="lengthFilter">
+                <option value="" data-i18n="filter.allLengths"></option>
+                <option value="single_word" data-i18n="filter.single"></option>
+                <option value="multi_word" data-i18n="filter.multi"></option>
+                <option value="three_or_fewer" data-i18n="filter.short"></option>
+                <option value="over_three" data-i18n="filter.long"></option>
+                <option value="1" data-i18n="filter.exact1"></option>
+                <option value="2" data-i18n="filter.exact2"></option>
+                <option value="3" data-i18n="filter.exact3"></option>
+                <option value="4+" data-i18n="filter.exact4"></option>
+              </select>
+            </div>
+            <div class="reset-cell">
+              <button class="button ghost" id="resetFilters" type="button" data-i18n="filter.reset"></button>
+            </div>
+          </div>
+          <div class="result-line">
+            <p id="resultStatus" aria-live="polite"></p>
+            <div class="active-filters" id="activeFilters"></div>
+          </div>
+        </div>
+
+        <div class="chart-grid">
+          <article class="chart-card full">
+            <div class="card-head">
+              <div>
+                <p class="card-kicker" data-i18n="sankey.kicker"></p>
+                <h3 class="card-title" data-i18n="sankey.title"></h3>
+                <p class="chart-question" data-i18n="sankey.caption"></p>
+              </div>
+              <div class="chart-controls">
+                <label class="toggle-control">
+                  <input id="sankeyLabels" type="checkbox">
+                  <span data-i18n="sankey.showLabels"></span>
+                </label>
+                <button class="button ghost compact" id="resetSankey" type="button" data-i18n="sankey.reset"></button>
+                <label class="range-field" for="sankeyMin">
+                  <span class="range-top">
+                    <span data-i18n="sankey.minFlow"></span>
+                    <output id="sankeyMinOutput" for="sankeyMin">1</output>
+                  </span>
+                  <input id="sankeyMin" type="range" min="1" max="1" value="1" step="1">
+                </label>
+              </div>
+            </div>
+            <div class="chart-canvas" id="sankeyChart" data-data-view></div>
+            <div class="legend" id="sankeyLegend"></div>
+            <output class="chart-status" id="sankeyFlowStatus" aria-live="polite"></output>
+          </article>
+
+          <article class="chart-card">
+            <div class="card-head">
+              <div>
+                <p class="card-kicker" data-i18n="treemap.kicker"></p>
+                <h3 class="card-title" data-i18n="treemap.title"></h3>
+                <p class="chart-question" data-i18n="treemap.caption"></p>
+              </div>
+            </div>
+            <div class="chart-canvas" id="treemapChart" data-data-view></div>
+          </article>
+
+          <article class="chart-card">
+            <div class="card-head">
+              <div>
+                <p class="card-kicker" data-i18n="heatmap.kicker"></p>
+                <h3 class="card-title" data-i18n="heatmap.title"></h3>
+                <p class="chart-question" data-i18n="heatmap.caption"></p>
+              </div>
+              <div class="chart-controls">
+                <div class="field">
+                  <label for="heatmapMeasure" data-i18n="heatmap.measure"></label>
+                  <select class="select" id="heatmapMeasure">
+                    <option value="percent" data-i18n="heatmap.percent"></option>
+                    <option value="count" data-i18n="heatmap.count"></option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="heatmap-wrap" id="heatmapChart" data-data-view></div>
+            <div class="legend" id="heatmapLegend"></div>
+          </article>
+
+          <article class="chart-card full table-card">
+            <div class="table-toolbar">
+              <div>
+                <h3 data-i18n="table.title"></h3>
+                <p data-i18n="table.note"></p>
+              </div>
+              <button class="button" id="exportTable" type="button" data-i18n="table.export"></button>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table" id="corpusTable">
+                <thead>
+                  <tr>
+                    <th><button class="sort-button" type="button" data-sort="id" data-i18n="table.id"></button></th>
+                    <th><button class="sort-button" type="button" data-sort="source" data-i18n="table.source"></button></th>
+                    <th><button class="sort-button" type="button" data-sort="target" data-i18n="table.target"></button></th>
+                    <th><button class="sort-button" type="button" data-sort="medium" data-i18n="table.medium"></button></th>
+                    <th><button class="sort-button" type="button" data-sort="category" data-i18n="table.category"></button></th>
+                    <th><button class="sort-button" type="button" data-sort="wordCount" data-i18n="table.length"></button></th>
+                    <th><button class="sort-button" type="button" data-sort="checked" data-i18n="table.checked"></button></th>
+                  </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+              </table>
+            </div>
+            <div class="table-footer">
+              <div class="pagination">
+                <button class="button ghost" id="previousPage" type="button" data-i18n="table.prev"></button>
+                <output id="pageStatus" aria-live="polite"></output>
+                <button class="button ghost" id="nextPage" type="button" data-i18n="table.next"></button>
+              </div>
+              <p id="tableCount" class="chart-caption"></p>
+            </div>
+            <div class="selection-panel is-empty" id="selectionPanel"></div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong data-i18n="footer.aboutTitle"></strong>
+          <p data-i18n="footer.aboutBody"></p>
+          <p class="footer-source">
+            <span class="lang-en">Corpus source: <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a> via OPUS, CC-BY-SA.</span>
+            <span class="lang-zh">語料來源：OPUS 的 <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a>，CC-BY-SA。</span>
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#explore" data-i18n="footer.explore"></a>
+          <a href="report.html#method" data-i18n="footer.method"></a>
+          <a href="report.html" data-i18n="footer.report"></a>
+          <a href="codebook.html" data-i18n="footer.codebook"></a>
+          <a href="ai-use.html" data-i18n="footer.ai"></a>
+        </nav>
+      </div>
+    </footer>
+
+    <noscript>
+      <p class="no-js" data-i18n="common.noscript">This interactive corpus requires JavaScript.</p>
+    </noscript>
+    <script src="assets/i18n.js" defer></script>
+    <script src="assets/site.js" defer></script>
+    <script src="assets/explorer.js" defer></script>
+  </body>
+</html>

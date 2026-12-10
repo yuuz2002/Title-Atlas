@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Bilingual codebook for classifying English-to-Chinese work-title translation strategies."
+    >
+    <title>Codebook | Title Atlas</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">T→</span>
+          <span class="brand-copy">
+            <strong data-i18n="site.name">Title Atlas</strong>
+            <span data-i18n="site.subtitle">English-Chinese corpus</span>
+          </span>
+        </a>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation">
+          <a href="index.html#explore" data-i18n="nav.explore">Explorer</a>
+          <a href="report.html" data-i18n="nav.report">Learning report</a>
+          <a href="codebook.html" data-i18n="nav.codebook">Codebook</a>
+          <a href="ai-use.html" data-i18n="nav.ai">AI use</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="language-switch"
+            type="button"
+            data-language-switch
+            aria-label="Switch interface to Traditional Chinese"
+            aria-pressed="false"
+          >繁中</button>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-nav-toggle
+            aria-controls="site-navigation"
+            aria-expanded="false"
+            data-i18n-aria-label="nav.menu"
+          ><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" id="main">
+      <header class="page-intro">
+        <p class="eyebrow" data-i18n="page.codebook.eyebrow"></p>
+        <h1>
+          <span class="lang-en">Five categories. One explicit decision path.</span>
+          <span class="lang-zh">五個類別，一條明確的判定路徑。</span>
+        </h1>
+        <p>
+          <span class="lang-en">Definitions, positive examples, boundary cases and the revision record used for the frozen analysis.</span>
+          <span class="lang-zh">凍結分析所依據的定義、正例、邊界案例與修訂記錄。</span>
+        </p>
+      </header>
+
+      <div class="prose-layout">
+        <nav class="toc" aria-label="Codebook contents">
+          <strong>Contents / 目錄</strong>
+          <a href="#unit">Unit / 單位</a>
+          <a href="#categories">Categories / 類別</a>
+          <a href="#boundaries">Boundaries / 邊界</a>
+          <a href="#priority">Priority / 判定次序</a>
+          <a href="#revisions">Revisions / 修訂</a>
+        </nav>
+
+        <article class="article">
+          <section id="unit">
+            <p class="section-tag">Codebook v3 · Frozen 3 Dec 2026</p>
+            <h2><span class="lang-en">Unit of analysis</span><span class="lang-zh">分析單位</span></h2>
+            <p class="lang-en">One unit is one English work-title core paired with one Chinese work-title core. Medium qualifiers such as <em>(film)</em>, <em>(novel)</em> or <em>(TV series)</em> are removed before classification and stored separately as <code>title_type</code>.</p>
+            <p class="lang-zh">一個分析單位是一組英文作品名核心與中文作品名核心。分類前先移除 <em>(film)</em>、<em>(novel)</em>、<em>(TV series)</em> 等媒介限定語，並另存為 <code>title_type</code>。</p>
+            <p class="lang-en">The accepted Chinese title must be purely simplified or use only characters shared by the simplified and traditional systems. Different scripts for the same Chinese wording are not treated as different translations.</p>
+            <p class="lang-zh">中文標題必須是純簡體，或只使用簡繁通用字形；同一中文用字的繁簡字形差異不算不同翻譯。</p>
+          </section>
+
+          <section id="categories">
+            <p class="section-tag">Theory source: Vinay &amp; Darbelnet (2000)</p>
+            <h2><span class="lang-en">Definitions</span><span class="lang-zh">類別定義</span></h2>
+            <div class="code-grid">
+              <article class="code-card" style="--category-color: var(--cat-retained_original)">
+                <span class="code">retained_original</span>
+                <h3><span class="lang-en">Retained original name</span><span class="lang-zh">保留原英文標題</span></h3>
+                <p class="lang-en"><strong>Definition:</strong> The source title is retained in its original English form, including its letters and numbers. Its theoretical basis is Vinay and Darbelnet’s procedure of borrowing.</p>
+                <p class="lang-zh"><strong>定義：</strong>保留原英文標題，包括原有的英文字母與數字；分類的理論基礎是維奈與達貝爾奈的「借詞」。</p>
+                <p class="lang-en"><strong>Theory source:</strong> Vinay &amp; Darbelnet (2000), borrowing.</p>
+                <p class="lang-zh"><strong>理論來源：</strong>Vinay &amp; Darbelnet（2000），借詞。</p>
+                <p class="lang-en"><strong>Decision rule:</strong> Choose this category when the complete English or alphanumeric title remains without a substantive Chinese translation.</p>
+                <p class="lang-zh"><strong>判定規則：</strong>當完整的英文或字母數字標題保留，且沒有實質中文翻譯時，選用此類。</p>
+                <p class="lang-en"><strong>Positive example:</strong> <em>H2</em> → H2. The original English and numerical title is retained in full.</p>
+                <p class="lang-zh"><strong>正例：</strong><em>H2</em> → H2。原有英文與數字標題完整保留。</p>
+              </article>
+
+              <article class="code-card" style="--category-color: var(--cat-phonetic_proper_name)">
+                <span class="code">phonetic_proper_name</span>
+                <h3><span class="lang-en">Phonetic translation / proper-name rendering</span><span class="lang-zh">音譯或專名翻譯</span></h3>
+                <p class="lang-en"><strong>Definition:</strong> Phonetic translation, or the conventional transliteration of a proper name such as a person or place name.</p>
+                <p class="lang-zh"><strong>定義：</strong>音譯，或是人名、地名等專有名稱約定俗成的音譯。</p>
+                <p class="lang-en"><strong>Theory source:</strong> Vinay &amp; Darbelnet (2000); established proper-name rendering.</p>
+                <p class="lang-zh"><strong>理論來源：</strong>Vinay &amp; Darbelnet（2000）；專名約定俗成的譯法。</p>
+                <p class="lang-en"><strong>Decision rule:</strong> Choose this category when the title mainly reproduces sound or an established proper-name form; titles needing substantial additional translation belong under composite mixed translation.</p>
+                <p class="lang-zh"><strong>判定規則：</strong>標題主要以讀音或既定專名形式再現時選用此類；若還需要大量其他翻譯操作，則歸入混合譯法。</p>
+                <p class="lang-en"><strong>Positive example:</strong> <em>Himalaya</em> → 喜马拉雅. This is both phonetic and a fixed conventional proper-name translation.</p>
+                <p class="lang-zh"><strong>正例：</strong><em>Himalaya</em> → 喜马拉雅。這既是音譯，也是專名約定俗成的固定翻譯。</p>
+                <p class="lang-en"><strong>Negative example:</strong> <em>Washington Square</em> → 华盛顿广场. Although part of the title is transliterated, the title as a whole is literal translation.</p>
+                <p class="lang-zh"><strong>反例：</strong><em>Washington Square</em> → 华盛顿广场。雖然包含專名音譯，但整體上屬於直譯。</p>
+              </article>
+
+              <article class="code-card" style="--category-color: var(--cat-literal)">
+                <span class="code">literal</span>
+                <h3><span class="lang-en">Literal translation</span><span class="lang-zh">直譯</span></h3>
+                <p class="lang-en"><strong>Definition:</strong> The theoretical basis is Vinay and Darbelnet’s direct translation procedure. In this corpus, the category is extended into a broader one that includes literal translation plus information addition or adjustment, where the Chinese title makes an implied piece of common knowledge or a category word explicit.</p>
+                <p class="lang-zh"><strong>定義：</strong>理論基礎是維奈與達貝爾奈的「直譯」。本語料庫把此類別擴展為較宏觀的分類，包括「直譯＋資訊增譯／調整」，即在翻譯中補充原目標隱含的常識或類別詞。</p>
+                <p class="lang-en"><strong>Theory source:</strong> Vinay &amp; Darbelnet (2000), direct translation.</p>
+                <p class="lang-zh"><strong>理論來源：</strong>Vinay &amp; Darbelnet（2000），直譯。</p>
+                <p class="lang-en"><strong>Decision rule:</strong> Choose literal translation when the source meaning is kept and any addition only clarifies an implied historical referent or category; a substantial creative change moves the case to transcreation.</p>
+                <p class="lang-zh"><strong>判定規則：</strong>當原文意義保留，且增補僅澄清隱含的歷史指涉或類別時，歸入直譯；若出現實質創意改寫，則歸入創意改寫。</p>
+                <p class="lang-en"><strong>Positive example:</strong> <em>Cross of Iron</em> → 铁十字勋章. Literally, the translator adds “medal,” but in English the title points to the German Iron Cross of the Second World War. The small addition makes an implied referent explicit and is therefore treated as literal translation.</p>
+                <p class="lang-zh"><strong>正例：</strong><em>Cross of Iron</em> → 铁十字勋章。字面上譯者增加了「勳章」，但 “Cross of Iron” 在英文中指向二戰時期德軍的「鐵十字勳章」。這類輕微增譯只是在明示已隱含的指涉，因此歸入直譯。</p>
+                <p class="lang-en"><strong>Negative example:</strong> <em>Last Resort</em> → 破釜沉舟. The translator makes a creative leap beyond the source meaning, so the case belongs under transcreation.</p>
+                <p class="lang-zh"><strong>反例：</strong><em>Last Resort</em> → 破釜沉舟。譯者作出超出原文意義範圍的創意轉換，因此歸入創意改寫。</p>
+              </article>
+
+              <article class="code-card" style="--category-color: var(--cat-transcreation)">
+                <span class="code">transcreation</span>
+                <h3><span class="lang-en">Transcreation</span><span class="lang-zh">創意改寫</span></h3>
+                <p class="lang-en"><strong>Definition:</strong> Creative translation based on the work’s characters, plot or theme, or a creative choice shaped by the target market’s cultural environment, audience perspective and preferences. Its theoretical basis is adaptation.</p>
+                <p class="lang-zh"><strong>定義：</strong>根據作品角色、情節或主旨進行的創造性翻譯，或根據目標市場文化環境、受眾視角與偏好進行的創意翻譯；理論基礎是「改編」。</p>
+                <p class="lang-en"><strong>Theory source:</strong> Vinay &amp; Darbelnet (2000), adaptation.</p>
+                <p class="lang-zh"><strong>理論來源：</strong>Vinay &amp; Darbelnet（2000），改編。</p>
+                <p class="lang-en"><strong>Decision rule:</strong> Choose transcreation when one coherent creative reframing replaces the source title’s literal meaning.</p>
+                <p class="lang-zh"><strong>判定規則：</strong>當一個完整而連貫的創意框架取代原標題的字面意義時，選用創意改寫。</p>
+                <p class="lang-en"><strong>Positive example:</strong> <em>Evita</em> → 贝隆夫人.</p>
+                <p class="lang-zh"><strong>正例：</strong><em>Evita</em> → 贝隆夫人。</p>
+                <p class="lang-en"><strong>Negative example:</strong> <em>Spider-Man</em> → 蜘蛛侠. “蜘蛛” is literal, while “侠” is a creative adaptation for the Chinese market, so the case belongs under composite mixed translation.</p>
+                <p class="lang-zh"><strong>反例：</strong><em>Spider-Man</em> → 蜘蛛侠。「蜘蛛」是直譯，而「俠」是根據中文市場進行的創造性改編，因此歸入混合譯法。</p>
+              </article>
+
+              <article class="code-card" style="--category-color: var(--cat-composite_mixed)">
+                <span class="code">composite_mixed</span>
+                <h3><span class="lang-en">Composite mixed translation</span><span class="lang-zh">混合譯法</span></h3>
+                <p class="lang-en"><strong>Definition:</strong> A mixed-strategy title combining two or more substantive operations: phonetic or proper-name rendering plus literal translation; a retained English element plus literal translation; or literal translation plus transcreation.</p>
+                <p class="lang-zh"><strong>定義：</strong>混合策略翻譯，主要包括：音譯／專名翻譯＋直譯；保留部分英文標題＋直譯；直譯＋創意改寫。</p>
+                <p class="lang-en"><strong>Theory source:</strong> Vinay &amp; Darbelnet (2000), combining the procedures identified above.</p>
+                <p class="lang-zh"><strong>理論來源：</strong>Vinay &amp; Darbelnet（2000）；組合上述已辨識的翻譯程序。</p>
+                <p class="lang-en"><strong>Decision rule:</strong> Choose this category only when at least two of the listed operations jointly form the Chinese title.</p>
+                <p class="lang-zh"><strong>判定規則：</strong>只有當上述至少兩種操作共同構成中文標題時，才選用此類。</p>
+                <p class="lang-en"><strong>Positive example:</strong> <em>The Devil Wears Prada</em> → 穿Prada的恶魔.</p>
+                <p class="lang-zh"><strong>正例：</strong><em>The Devil Wears Prada</em> → 穿Prada的恶魔。</p>
+                <p class="lang-en"><strong>Negative example:</strong> <em>Doors</em> → 大门. Only one literal operation is present.</p>
+                <p class="lang-zh"><strong>反例：</strong><em>Doors</em> → 大门。標題中只有單一直譯操作。</p>
+              </article>
+            </div>
+          </section>
+
+          <section id="boundaries">
+            <p class="section-tag">Boundary case / 邊界案例</p>
+            <h2><span class="lang-en">Boundary case</span><span class="lang-zh">邊界案例</span></h2>
+            <article class="boundary-case">
+              <h3><span class="lang-en">Boundary case: <em>The Shining</em> → 闪灵</span><span class="lang-zh">邊界案例：<em>The Shining</em> → 闪灵</span></h3>
+              <p class="lang-en">This is a particularly interesting translation. On the surface it looks like a creative translation: the translator introduces a supernatural element that fits the work’s ghost-story theme. At the same time, the Chinese title retains and literally translates part of the source title, <em>Shining</em>. After checking the available background, I learned that the translator’s original idea was phonetic, and that “闪灵” resembles the procedure of a calque.</p>
+              <p class="lang-zh">這是一個很巧妙的翻譯案例：表面上看似創造性翻譯，譯者在標題中加入超自然內容，符合作品的靈異主題；但譯名又保留、直譯了原標題的一部分（<em>Shining</em>）。查閱資料後，我了解到譯者最初的翻譯構想是音譯；「閃靈」的翻譯類似理論中的「仿造詞語」。</p>
+              <p class="lang-en">I therefore place the case under <strong>composite mixed translation</strong>, specifically <strong>literal translation + transcreation</strong>.</p>
+              <p class="lang-zh">最終，我選擇將其放入<strong>混合譯法</strong>，屬於<strong>直譯＋創意改寫</strong>。</p>
+            </article>
+          </section>
+
+          <section id="priority">
+            <p class="section-tag">Decision order / 判定次序</p>
+            <h2><span class="lang-en">Decision order</span><span class="lang-zh">判定次序</span></h2>
+            <ol class="decision-list">
+              <li><span class="lang-en">Remove medium qualifiers and record the medium separately.</span><span class="lang-zh">先移除媒介限定語，另存媒介欄位。</span></li>
+              <li><span class="lang-en">Apply <code>retained_original</code> if the core remains in English.</span><span class="lang-zh">若核心名稱仍為英文，先套用 <code>retained_original</code>。</span></li>
+              <li><span class="lang-en">Check <code>composite_mixed</code> before any single-operation category.</span><span class="lang-zh">套用任何單一操作類別前，先檢查 <code>composite_mixed</code>。</span></li>
+              <li><span class="lang-en">Decide whether the dominant operation is phonetic/proper-name or transcreation.</span><span class="lang-zh">判斷主要操作是音譯／專名，還是創意改寫。</span></li>
+              <li><span class="lang-en">Use literal translation when the core meaning remains and additions merely clarify implied information.</span><span class="lang-zh">核心語義保留、增補僅澄清隱含資訊時，使用直譯。</span></li>
+              <li><span class="lang-en">Send ambiguous cases to manual review rather than forcing a category.</span><span class="lang-zh">邊界案例交人工審核，不強行歸類。</span></li>
+            </ol>
+          </section>
+
+          <section id="revisions">
+            <p class="section-tag">Revision record / 修訂記錄</p>
+            <h2><span class="lang-en">What changed after testing</span><span class="lang-zh">測試後修訂了什麼</span></h2>
+            <ul class="lang-en">
+              <li><strong>1 Dec 2026:</strong> Five-category pilot completed on 25 valid entries.</li>
+              <li><strong>2 Dec 2026:</strong> <code>literal</code> expanded to include implied category information; <em>Cross of Iron</em> → 铁十字勋章 reclassified accordingly.</li>
+              <li><strong>2 Dec 2026:</strong> <em>The Shining</em> → 闪灵 and <em>Sword Stained with Royal Blood</em> → 碧血剑 reclassified as composite mixed after the 30-entry test.</li>
+              <li><strong>3 Dec 2026:</strong> Primary annotation frozen as analysis baseline v1 with 513 records.</li>
+              <li><strong>9 Dec 2026:</strong> Three mixed subtypes added only for exploratory website analysis; the frozen primary label was not changed.</li>
+            </ul>
+            <ul class="lang-zh">
+              <li><strong>2026 年 12 月 1 日：</strong>以 25 條有效記錄完成五類先導測試。</li>
+              <li><strong>2026 年 12 月 2 日：</strong>把隱含類別資訊納入 <code>literal</code>；<em>Cross of Iron</em> → 铁十字勋章 因而改歸此類。</li>
+              <li><strong>2026 年 12 月 2 日：</strong>經 30 條測試後，<em>The Shining</em> → 闪灵 與 <em>Sword Stained with Royal Blood</em> → 碧血剑 改歸混合譯法。</li>
+              <li><strong>2026 年 12 月 3 日：</strong>主標註凍結為 analysis baseline v1，共 513 條。</li>
+              <li><strong>2026 年 12 月 9 日：</strong>只為網站探索分析新增三個混合譯法子類型；凍結主標籤不變。</li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong data-i18n="footer.aboutTitle"></strong>
+          <p data-i18n="footer.aboutBody"></p>
+          <p class="footer-source">
+            <span class="lang-en">Corpus source: <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a> via OPUS, CC-BY-SA.</span>
+            <span class="lang-zh">語料來源：OPUS 的 <a href="https://opus.nlpl.eu/datasets/LinguaTools-WikiTitles/v2014?pair=en%26zh">LinguaTools-WikiTitles v2014</a>，CC-BY-SA。</span>
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html#explore" data-i18n="footer.explore"></a>
+          <a href="report.html#method" data-i18n="footer.method"></a>
+          <a href="report.html" data-i18n="footer.report"></a>
+          <a href="codebook.html" data-i18n="footer.codebook"></a>
+          <a href="ai-use.html" data-i18n="footer.ai"></a>
+        </nav>
+      </div>
+    </footer>
+    <script src="assets/i18n.js" defer></script>
+    <script src="assets/site.js" defer></script>
+  </body>
+</html>

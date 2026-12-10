@@ -1,0 +1,30 @@
+{
+  "dataset": "English-Chinese Book and Screen Title Corpus",
+  "snapshot": "corpus_analysis_baseline_2026-12-03_v1.csv",
+  "version": "analysis_baseline_v1",
+  "frozen_on": "2026-12-03",
+  "status": "analysis_baseline_frozen",
+  "final_submission_snapshot": false,
+  "rows": 513,
+  "unique_entry_ids": true,
+  "human_checked_yes": 66,
+  "human_checked_no": 447,
+  "categories_assigned": 513,
+  "uncertain_remaining": 0,
+  "type_counts": {
+    "book": 100,
+    "film": 323,
+    "television": 90
+  },
+  "category_counts": {
+    "literal": 286,
+    "transcreation": 112,
+    "phonetic_proper_name": 63,
+    "composite_mixed": 40,
+    "retained_original": 12
+  },
+  "sha256": "CE51FE129D3A4996CF92CF0498CC78EDDC3DA113D4F63925873B2368C8FCB069",
+  "source_snapshot": "corpus_checkpoint_2026-12-03_annotated_v3.csv",
+  "change_policy": "Do not edit in place. Any data correction creates a new versioned baseline and requires recalculation of all reported statistics."
+}
+
